@@ -6,11 +6,11 @@
     <header>
     <img :src="ImgArvore" alt="Árvore de Natal" />
     <h1>Feliz Natal!!!!</h1>
-    <nav>
-        <ul>
-            <li>Início</li>
-            <li>Curiosidades</li>
-            <li>Galeria</li>
+    <nav class="main-nav">
+        <ul class="nav-list">
+            <li class="nav-item"><a class="nav-link" href="#">Início</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Curiosidades</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Galeria</a></li>
         </ul>
     </nav>
     </header>
@@ -24,20 +24,28 @@ header {
     align-items: center;
     justify-content: space-between;
      font-family: "Great Vibes", cursive;
-     nav {
-        width: 60%;
-        
-        ul {
-            display: flex;
-            justify-content: space-evenly;
-            font-size: 2rem;
-            li {
-                list-style: none;
-                color: #fff;
-                text-shadow: 2px 2px 4px #000000;
-            }
-        }
-     }
+}
+
+.main-nav {
+    width: 60%;
+}
+
+.nav-list {
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 2rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-item {
+    color: #fff;
+    text-shadow: 2px 2px 4px #000000;
+}
+.nav-link {
+    color: inherit;
+    text-decoration: none;
 }
 header img {
     height: 6rem;

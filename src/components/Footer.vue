@@ -8,13 +8,13 @@
 <template>
     <footer>
         <div class="social-icons">
-            <img :src="ImgLinkedIn" alt="LinkedIn" />
-            <img :src="ImgInstagram" alt="Instagram" />
-            <img :src="ImgGitHub" alt="GitHub" />
+            <a href="#" target="_blank" rel="noopener noreferrer"><img :src="ImgLinkedIn" alt="LinkedIn" /></a>
+            <a href="#" target="_blank" rel="noopener noreferrer"><img :src="ImgInstagram" alt="Instagram" /></a>
+            <a href="#" target="_blank" rel="noopener noreferrer"><img :src="ImgGitHub" alt="GitHub" /></a>
         </div>
         <div class="info-text">
             <p>Nome do Aluno: Bianca Caetano</p>
-            <p>Nome dos Instrutor(a): Carol e Kleber</p>
+            <p>Nome dos Instrutor(a)</p>
             <p>Nome dos facilitadores </p>
             <p>Layout criado para fim natalísticos na escola vai na web</p>
         </div>
@@ -35,11 +35,16 @@
         text-align: center;
     }
 
-    .social-icons img {
-        height: 4rem;
+    .social-icons {
+        display: flex;
+        /* gap: 1rem; */
+
+        img {
+            height: 3rem;
+        }
     }
 
     footer div:last-child img {
-        height: 6rem;
+        height: 9rem;
     }
 </style>

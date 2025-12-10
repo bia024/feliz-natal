@@ -1,5 +1,6 @@
 <script setup>
 import ImgNoel from "../assets/noel.jpg";
+import ImgArvore from "../assets/arvore.png";
 import ImgCristal from "../assets/cristal.png";
 import ImgCidade from "../assets/cidade-enfeitada.jpg";
 import ImgRua from "../assets/rua-enfeitada.jpg";
@@ -10,8 +11,8 @@ import ImgPraca from "../assets/praca-natalina.png";
     <section>
       <img :src="ImgNoel" alt="Papai Noel" />
     </section>
-    <section class="arvore-section">
-      <img :src="ImgCristal" alt=" Cristal de Neve" />
+    <!-- <section class="arvore-section">
+      <img :src="ImgArvore" alt="Árvore de Natal decorada" />
       <div>
         <p>
           A tradição da árvore de Natal começou no século XVI, na Alemanha. As
@@ -20,7 +21,7 @@ import ImgPraca from "../assets/praca-natalina.png";
           elaboradas, incluindo luzes e ornamentos.
         </p>
       </div>
-    </section>
+    </section> -->
     <section class="info-section">
       <div>
         <img :src="ImgCristal" alt="Cristal de Neve" />
@@ -35,15 +36,15 @@ import ImgPraca from "../assets/praca-natalina.png";
       </div>
     </section>
     <section class="ultima-section">
-      <div>
+      <figure>
         <img :src="ImgCidade" alt="Cidade Enfeitada" />
-      </div>
-      <div>
+      </figure>
+      <figure>
         <img :src="ImgRua" alt="Rua Enfeitada" />
-      </div>
-      <div>
+      </figure>
+      <figure>
         <img :src="ImgPraca" alt="Praça Natalina" />
-      </div>
+      </figure>
     </section>
   </main>
 </template>
@@ -91,7 +92,7 @@ main section img {
   align-items: center;
 }
 
-.ultima-section div {
+.ultima-section figure {
   flex: 1;
   text-align: center;
 }
